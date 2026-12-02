@@ -1,12 +1,14 @@
 {
   "started_at": "2026-12-02T00:31:25.019Z",
-  "last_tick": "2026-12-02T10:06:41.664Z",
+  "last_tick": "2026-12-02T10:11:46.245Z",
   "last_result": {
-    "action": "idle",
-    "anchored": 11
+    "action": "anchored",
+    "batch_id": "qwatt-chispa-01-000011",
+    "tx_hash": "6730441d0fde654316f42a219d35e3d26c78c0e0ef386ceaf3affea1516e48d5",
+    "ledger": 6036532
   },
   "feed": "https://raw.githubusercontent.com/academiaseul/qwatt-evidence/main/rehearsal-2026-12-01",
-  "feed_commit": "cb982521b7137723bef25e00095cd53e8d60f44a",
-  "signed": 11,
+  "feed_commit": "e4facd5fc9b5b363bb4a3724c5610660af62a194",
+  "signed": 12,
   "refused": 0
 }
