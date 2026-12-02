@@ -1,12 +1,12 @@
 {
   "started_at": "2026-12-02T00:31:25.019Z",
-  "last_tick": "2026-12-02T07:51:38.313Z",
+  "last_tick": "2026-12-02T07:56:38.223Z",
   "last_result": {
     "action": "idle",
     "anchored": 9
   },
   "feed": "https://raw.githubusercontent.com/academiaseul/qwatt-evidence/main/rehearsal-2026-12-01",
-  "feed_commit": "b14d44aba6bce61a30fe122d46a0a069b558e8b2",
+  "feed_commit": "975f6d4b8819eea7b58cd28db95481da29686c5d",
   "signed": 9,
   "refused": 0
 }
