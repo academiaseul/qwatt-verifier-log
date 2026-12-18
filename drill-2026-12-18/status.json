@@ -1,12 +1,12 @@
 {
-  "started_at": "2026-12-18T16:28:18.105Z",
-  "last_tick": "2026-12-18T17:09:50.308Z",
+  "started_at": "2026-12-18T18:41:09.635Z",
+  "last_tick": "2026-12-18T18:41:46.400Z",
   "last_result": {
     "action": "idle",
-    "anchored": 3
+    "anchored": 4
   },
   "feed": "https://raw.githubusercontent.com/academiaseul/qwatt-evidence/main/drill-2026-12-18",
-  "feed_commit": "762f94b7d51b55bf4c9a650c48153ece2ea04e68",
-  "signed": 2,
+  "feed_commit": "ce4b600ad7a81885b8f3521415577aa7ea329bff",
+  "signed": 3,
   "refused": 0
 }
