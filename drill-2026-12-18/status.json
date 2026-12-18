@@ -1,13 +1,13 @@
 {
   "started_at": "2026-12-18T21:02:59.978Z",
-  "last_tick": "2026-12-18T21:09:04.997Z",
+  "last_tick": "2026-12-18T21:11:05.092Z",
   "last_result": {
     "action": "wait",
     "reason": "nothing proposed",
-    "batch_id": "qwatt-chispa-01-000005"
+    "batch_id": "qwatt-chispa-01-000006"
   },
   "feed": "https://raw.githubusercontent.com/academiaseul/qwatt-evidence/main/drill-2026-12-18",
-  "feed_commit": "baeb8c1f790b16c9d2e226a6fae141f385e145cc",
-  "signed": 4,
+  "feed_commit": "3b824ca7f6ef63e1144601fc1447ec5f6e382e9a",
+  "signed": 5,
   "refused": 0
 }
