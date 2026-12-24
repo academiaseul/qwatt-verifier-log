@@ -1,12 +1,13 @@
 {
   "started_at": "2026-12-23T01:26:22.604Z",
-  "last_tick": "2026-12-24T14:59:19.916Z",
+  "last_tick": "2026-12-24T15:04:29.361Z",
   "last_result": {
-    "action": "idle",
-    "anchored": 11
+    "action": "error",
+    "reason": "verifier.feed_unavailable",
+    "detail": "head commit of https://raw.githubusercontent.com/academiaseul/qwatt-evidence/main/instaward2: fetch failed"
   },
   "feed": "https://raw.githubusercontent.com/academiaseul/qwatt-evidence/main/instaward2",
-  "feed_commit": "ae7495c6eeb2fd0c1f378e347c0c6d76f1464444",
+  "feed_commit": "bb10bece8a23fb8684018f3d3e912f38b9cb3c6f",
   "signed": 11,
   "refused": 0
 }
