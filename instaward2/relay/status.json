@@ -5,10 +5,18 @@
   "site": "relay-simulated",
   "level": 0,
   "feed": "https://raw.githubusercontent.com/academiaseul/qwatt-evidence/main/instaward2",
-  "last_tick": "2026-12-25T15:48:13.000Z",
+  "last_tick": "2026-12-25T15:52:42.000Z",
   "last_result": {
-    "action": "error",
-    "reason": "internal",
-    "detail": "Account not found: GCZBCVSGQHMHXLUPWVSEPHMVSLKUB3JD5QIWWJLDFUWIZ323ZZ4F65MS"
+    "action": "up_to_date",
+    "anchors": 36,
+    "plan": {
+      "status": "up_to_date",
+      "n": "36",
+      "reason": null,
+      "detail": null,
+      "batch_seq": null,
+      "batch_sha256": null,
+      "cumulative_mwh": null
+    }
   }
 }
