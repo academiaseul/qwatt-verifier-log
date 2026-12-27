@@ -5,20 +5,18 @@
   "site": "relay-simulated",
   "level": 0,
   "feed": "https://raw.githubusercontent.com/academiaseul/qwatt-evidence/main/instaward2",
-  "last_tick": "2026-12-27T23:03:21.000Z",
+  "last_tick": "2026-12-27T23:08:31.000Z",
   "last_result": {
-    "action": "landed",
+    "action": "up_to_date",
     "anchors": 92,
     "plan": {
-      "status": "next",
-      "n": "91",
+      "status": "up_to_date",
+      "n": "92",
       "reason": null,
       "detail": null,
-      "batch_seq": 91,
-      "batch_sha256": "2735c7b2ce6d8f52a3731554d63e7e70cc0e40e02fc19c1382d20ec6603cad9f",
-      "cumulative_mwh": "3497208"
-    },
-    "tx_hash": "0cbe03cf3c09e16ba7fe9faa6952a4bec66ae00010a271a36a1c5db10a4efeda",
-    "ledger": 6477788
+      "batch_seq": null,
+      "batch_sha256": null,
+      "cumulative_mwh": null
+    }
   }
 }
