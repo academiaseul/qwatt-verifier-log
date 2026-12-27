@@ -1,12 +1,13 @@
 {
   "started_at": "2026-12-26T14:20:24.725Z",
-  "last_tick": "2026-12-27T10:55:41.933Z",
+  "last_tick": "2026-12-27T11:00:44.447Z",
   "last_result": {
-    "action": "idle",
-    "anchored": 79
+    "action": "wait",
+    "reason": "nothing proposed",
+    "batch_id": "qwatt-chispa-01-000079"
   },
   "feed": "https://raw.githubusercontent.com/academiaseul/qwatt-evidence/main/instaward2",
-  "feed_commit": "46eb3cd5b7d7019ba1857eff5e18311826a9e74f",
+  "feed_commit": "f1225186d800bb1fd6672906c2f744906127d058",
   "signed": 79,
   "refused": 0
 }
