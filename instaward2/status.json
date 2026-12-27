@@ -1,13 +1,13 @@
 {
   "started_at": "2026-12-26T14:20:24.725Z",
-  "last_tick": "2026-12-27T06:30:40.703Z",
+  "last_tick": "2026-12-27T10:37:43.426Z",
   "last_result": {
-    "action": "error",
-    "reason": "internal",
-    "detail": "getaddrinfo EAI_AGAIN horizon-testnet.stellar.org"
+    "action": "wait",
+    "reason": "nothing proposed",
+    "batch_id": "qwatt-chispa-01-000076"
   },
   "feed": "https://raw.githubusercontent.com/academiaseul/qwatt-evidence/main/instaward2",
-  "feed_commit": "5d742ce3f4d2b63721197f8d5fcf5f5ae4ddb7d7",
-  "signed": 75,
+  "feed_commit": "8b666400e4dc1f7666119292080743793f7f57f7",
+  "signed": 76,
   "refused": 0
 }
