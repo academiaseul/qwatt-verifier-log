@@ -1,9 +1,10 @@
 {
   "started_at": "2026-12-28T10:55:35.952Z",
-  "last_tick": "2026-12-28T16:52:16.809Z",
+  "last_tick": "2026-12-28T16:57:16.559Z",
   "last_result": {
-    "action": "idle",
-    "anchored": 109
+    "action": "error",
+    "reason": "internal",
+    "detail": "Internal Server Error"
   },
   "feed": "https://raw.githubusercontent.com/academiaseul/qwatt-evidence/main/instaward2",
   "feed_commit": "e94cdf936bae9796c39e9c60c273d22b1579c3ff",
