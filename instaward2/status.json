@@ -1,12 +1,12 @@
 {
   "started_at": "2026-12-28T20:56:01.058Z",
-  "last_tick": "2026-12-29T07:29:57.455Z",
+  "last_tick": "2026-12-29T07:34:57.589Z",
   "last_result": {
     "action": "idle",
     "anchored": 124
   },
   "feed": "https://raw.githubusercontent.com/academiaseul/qwatt-evidence/main/instaward2",
-  "feed_commit": "1fb827e4d7ebac643dfb4676f2b726f63e5d56ad",
+  "feed_commit": "8b402906e360b1b97579cfce011ead4adf3a7c6e",
   "signed": 124,
   "refused": 0
 }
