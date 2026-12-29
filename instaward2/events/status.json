@@ -17,85 +17,14 @@
   ],
   "genesis_ledger": 6339352,
   "window_ledgers": 720,
-  "last_tick": "2026-12-29T12:08:59.095Z",
+  "last_tick": "2026-12-29T12:23:59.374Z",
   "last_result": {
-    "action": "archived",
-    "windows": [
-      {
-        "from": 6494152,
-        "to": 6494871,
-        "events": 2
-      },
-      {
-        "from": 6494872,
-        "to": 6495591,
-        "events": 1
-      },
-      {
-        "from": 6495592,
-        "to": 6496311,
-        "events": 1
-      },
-      {
-        "from": 6496312,
-        "to": 6497031,
-        "events": 1
-      },
-      {
-        "from": 6497032,
-        "to": 6497751,
-        "events": 1
-      },
-      {
-        "from": 6497752,
-        "to": 6498471,
-        "events": 1
-      },
-      {
-        "from": 6498472,
-        "to": 6499191,
-        "events": 1
-      },
-      {
-        "from": 6499192,
-        "to": 6499911,
-        "events": 1
-      },
-      {
-        "from": 6499912,
-        "to": 6500631,
-        "events": 1
-      },
-      {
-        "from": 6500632,
-        "to": 6501351,
-        "events": 1
-      },
-      {
-        "from": 6501352,
-        "to": 6502071,
-        "events": 1
-      },
-      {
-        "from": 6502072,
-        "to": 6502791,
-        "events": 1
-      },
-      {
-        "from": 6502792,
-        "to": 6503511,
-        "events": 1
-      },
-      {
-        "from": 6503512,
-        "to": 6504231,
-        "events": 1
-      }
-    ],
+    "action": "up_to_date",
+    "windows": [],
     "failed_call_events_dropped": 0,
-    "rpc_latest_ledger": 6504494,
-    "rpc_oldest_ledger": 6383535,
-    "behind_ledgers": 263
+    "rpc_latest_ledger": 6504675,
+    "rpc_oldest_ledger": 6383716,
+    "behind_ledgers": 444
   },
   "windows": 229,
   "gaps": 0,
