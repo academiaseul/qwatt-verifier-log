@@ -17,17 +17,23 @@
   ],
   "genesis_ledger": 6339352,
   "window_ledgers": 720,
-  "last_tick": "2026-12-29T23:37:02.426Z",
+  "last_tick": "2026-12-29T23:52:03.260Z",
   "last_result": {
-    "action": "up_to_date",
-    "windows": [],
+    "action": "archived",
+    "windows": [
+      {
+        "from": 6512152,
+        "to": 6512871,
+        "events": 1
+      }
+    ],
     "failed_call_events_dropped": 0,
-    "rpc_latest_ledger": 6512752,
-    "rpc_oldest_ledger": 6391793,
-    "behind_ledgers": 601
+    "rpc_latest_ledger": 6512932,
+    "rpc_oldest_ledger": 6391973,
+    "behind_ledgers": 61
   },
-  "windows": 240,
+  "windows": 241,
   "gaps": 0,
-  "archived_to_ledger": 6512151,
-  "archived_to_time": "2026-12-29T22:46:57Z"
+  "archived_to_ledger": 6512871,
+  "archived_to_time": "2026-12-29T23:46:57Z"
 }
