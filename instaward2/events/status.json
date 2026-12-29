@@ -1,0 +1,33 @@
+{
+  "service": "qwatt-event-archive",
+  "format": "qwatt-events/v1",
+  "contracts": [
+    {
+      "name": "qwatt-issuance",
+      "id": "CDF2DG5BZPX2PNSJNVCAW7DZPFR6NV6WM5BKDUSY5Q5COGZBDIPDFTCF"
+    },
+    {
+      "name": "qwatt-asset",
+      "id": "CCDNNKEGGJDX5V3CQCYVTVO5YTRSYAMR7SMGWW6HMRH2VHUQBBH3GR5G"
+    },
+    {
+      "name": "qwa0sim-asset",
+      "id": "CDLMNUEXZSXK62IE72KCUBGEOBMFS6ZC66K6LFNK5Q4QH7MOTOGCD4ZP"
+    }
+  ],
+  "genesis_ledger": 6339352,
+  "window_ledgers": 720,
+  "last_tick": "2026-12-28T22:18:47.819Z",
+  "last_result": {
+    "action": "up_to_date",
+    "windows": [],
+    "failed_call_events_dropped": 0,
+    "rpc_latest_ledger": 6494533,
+    "rpc_oldest_ledger": 6373574,
+    "behind_ledgers": 382
+  },
+  "windows": 215,
+  "gaps": 0,
+  "archived_to_ledger": 6494151,
+  "archived_to_time": "2026-12-28T21:46:56Z"
+}

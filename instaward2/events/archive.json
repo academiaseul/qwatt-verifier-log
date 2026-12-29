@@ -1,0 +1,20 @@
+{
+  "format": "qwatt-events/v1",
+  "network_passphrase": "Test SDF Network ; September 2015",
+  "contracts": [
+    {
+      "name": "qwatt-issuance",
+      "id": "CDF2DG5BZPX2PNSJNVCAW7DZPFR6NV6WM5BKDUSY5Q5COGZBDIPDFTCF"
+    },
+    {
+      "name": "qwatt-asset",
+      "id": "CCDNNKEGGJDX5V3CQCYVTVO5YTRSYAMR7SMGWW6HMRH2VHUQBBH3GR5G"
+    },
+    {
+      "name": "qwa0sim-asset",
+      "id": "CDLMNUEXZSXK62IE72KCUBGEOBMFS6ZC66K6LFNK5Q4QH7MOTOGCD4ZP"
+    }
+  ],
+  "genesis_ledger": 6339352,
+  "window_ledgers": 720
+}
