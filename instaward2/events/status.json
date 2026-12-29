@@ -17,17 +17,88 @@
   ],
   "genesis_ledger": 6339352,
   "window_ledgers": 720,
-  "last_tick": "2026-12-28T22:18:47.819Z",
+  "last_tick": "2026-12-29T12:08:59.095Z",
   "last_result": {
-    "action": "up_to_date",
-    "windows": [],
+    "action": "archived",
+    "windows": [
+      {
+        "from": 6494152,
+        "to": 6494871,
+        "events": 2
+      },
+      {
+        "from": 6494872,
+        "to": 6495591,
+        "events": 1
+      },
+      {
+        "from": 6495592,
+        "to": 6496311,
+        "events": 1
+      },
+      {
+        "from": 6496312,
+        "to": 6497031,
+        "events": 1
+      },
+      {
+        "from": 6497032,
+        "to": 6497751,
+        "events": 1
+      },
+      {
+        "from": 6497752,
+        "to": 6498471,
+        "events": 1
+      },
+      {
+        "from": 6498472,
+        "to": 6499191,
+        "events": 1
+      },
+      {
+        "from": 6499192,
+        "to": 6499911,
+        "events": 1
+      },
+      {
+        "from": 6499912,
+        "to": 6500631,
+        "events": 1
+      },
+      {
+        "from": 6500632,
+        "to": 6501351,
+        "events": 1
+      },
+      {
+        "from": 6501352,
+        "to": 6502071,
+        "events": 1
+      },
+      {
+        "from": 6502072,
+        "to": 6502791,
+        "events": 1
+      },
+      {
+        "from": 6502792,
+        "to": 6503511,
+        "events": 1
+      },
+      {
+        "from": 6503512,
+        "to": 6504231,
+        "events": 1
+      }
+    ],
     "failed_call_events_dropped": 0,
-    "rpc_latest_ledger": 6494533,
-    "rpc_oldest_ledger": 6373574,
-    "behind_ledgers": 382
+    "rpc_latest_ledger": 6504494,
+    "rpc_oldest_ledger": 6383535,
+    "behind_ledgers": 263
   },
-  "windows": 215,
+  "windows": 229,
   "gaps": 0,
-  "archived_to_ledger": 6494151,
-  "archived_to_time": "2026-12-28T21:46:56Z"
+  "archived_to_ledger": 6504231,
+  "archived_to_time": "2026-12-29T11:46:56Z"
 }
