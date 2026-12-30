@@ -17,14 +17,14 @@
   ],
   "genesis_ledger": 6339352,
   "window_ledgers": 720,
-  "last_tick": "2026-12-30T21:22:39.836Z",
+  "last_tick": "2026-12-30T21:37:40.106Z",
   "last_result": {
     "action": "up_to_date",
     "windows": [],
     "failed_call_events_dropped": 0,
-    "rpc_latest_ledger": 6528419,
-    "rpc_oldest_ledger": 6407460,
-    "behind_ledgers": 428
+    "rpc_latest_ledger": 6528599,
+    "rpc_oldest_ledger": 6407640,
+    "behind_ledgers": 608
   },
   "windows": 262,
   "gaps": 0,
